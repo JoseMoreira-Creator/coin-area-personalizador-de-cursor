@@ -1,0 +1,19 @@
+# Backups locais
+*.backup
+*.backup-*
+*.backup_*
+
+# Compilação
+*.o
+*.a
+*.so
+*.build
+/build/
+/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Executáveis locais
+/coinarea-personalizador-cursor
